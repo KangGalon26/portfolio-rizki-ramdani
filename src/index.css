@@ -1,0 +1,48 @@
+/* Design tokens — palette: light grey #F5F5F5, navy #2C3E50, accent red #E74C3C */
+:root {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --navy: #2c3e50;
+  --navy-dark: #1f2d3a;
+  --accent: #e74c3c;
+  --accent-dark: #c0392b;
+  --text: #333333;
+  --muted: #6e7680;
+  --border: #e2e2e2;
+  --radius: 12px;
+  --shadow: 0 4px 16px rgba(44, 62, 80, 0.08);
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--navy);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
